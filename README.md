@@ -23,7 +23,7 @@ The minimum qualified HA version is 2026.10.4. The tested one- and two-gang
 switches are supported; profile detection is experimental. Sockets, curtains
 and other variants remain unqualified.
 
-Use **Pair new device** to start a bounded session for one new switch. Wait for confirmed pairing; detection alone is not success. See the [pairing guide for this source revision](https://github.com/psires/livolo_ec/blob/25e61e5054e4a066edefa04c9810f6b060e9bdaa/docs/PAIRING.md).
+Use **Pair new device** to start a bounded session for one new switch. Wait for confirmed pairing; detection alone is not success. See the [pairing guide for this source revision](https://github.com/psires/livolo_ec/blob/3f78144ca1471a36c899c01bcff5cce99c360d33/docs/PAIRING.md).
 
 New releases appear as an integration update item. Install an update and restart
 HA to apply it. App updates and radio firmware updates are separate items;
